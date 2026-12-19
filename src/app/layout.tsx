@@ -18,7 +18,7 @@ const structuredData = {
   url: siteOrigin,
   downloadUrl: siteLinks.installer,
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-  sameAs: ["https://github.com/harshittpanday/Flint", "https://x.com/harshittpanday"],
+  sameAs: ["https://github.com/harshittpanday/Flint", "https://x.com/harshittpandayy"],
 };
 
 export const metadata: Metadata = {
