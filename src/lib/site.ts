@@ -21,7 +21,7 @@ export const siteLinks = {
   previousRelease: "https://github.com/harshittpanday/Flint/releases/tag/v0.4",
   olderRelease: "https://github.com/harshittpanday/Flint/releases/tag/v0.3-Beta",
   discord: "https://discord.gg/atWfHfwjYy",
-  x: "https://x.com/harshittpanday",
+  x: "https://x.com/harshittpandayy",
 } as const;
 
 export const currentRelease = {
