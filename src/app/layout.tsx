@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Flint Launcher — A Lightweight Minecraft Launcher",
     description: "A focused Windows and Linux launcher for Minecraft profiles, Fabric, Java runtimes, and compatible mods.",
-    creator: "@harshittpanday",
+    creator: "@harshittpandayy",
   },
   category: "technology",
 };
