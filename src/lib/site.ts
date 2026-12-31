@@ -1,7 +1,7 @@
 export const WINDOWS_DOWNLOAD_URL =
-  "https://github.com/harshittpanday/Flint/releases/download/v0.5/Flint_0.3.0_x64-setup.exe";
+  "https://github.com/harshittpanday/Flint/releases/tag/v0.3.0/Flint_0.3.0_x64-setup.exe";
 export const WINDOWS_RELEASE_URL =
-  "https://github.com/harshittpanday/Flint/releases/tag/v0.5";
+  "https://github.com/harshittpanday/Flint/releases/tag/v0.3.0/";
 
 export const LINUX_DOWNLOAD_URL =
   "https://raw.githubusercontent.com/lazzy-amrit/Flint-linux/main/installer.sh";
